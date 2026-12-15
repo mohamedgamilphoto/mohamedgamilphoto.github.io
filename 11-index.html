@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Gamil — product photo retouching</title>
+<meta name="description" content="Product photo retouching and product visuals for e-commerce brands. Clean backgrounds, corrected colour and light, consistent sets across a collection.">
+<meta name="theme-color" content="#fdfcfb">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mohamed Gamil — product photo retouching">
+<meta property="og:description" content="Product photo retouching and product visuals for e-commerce brands.">
+<meta property="og:image" content="https://mohamedgamilphoto.github.io/1-sample-01.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231d1b1c'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23fff' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --ink: #1d1b1c;
+    --ink2: #6b6467;
+    --line: #e7e3e0;
+    --page: #fdfcfb;
+    --card: #ffffff;
+    --panel: #f4f1ee;
+    --focus: #2f6d5f;
+    --serif: Georgia, "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--page);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  body.lang-en [data-ar] { display: none; }
+  body.lang-ar [data-en] { display: none; }
+
+  .wrap { max-width: 1080px; margin: 0 auto; padding-inline: 20px; }
+  @media (min-width: 720px) { .wrap { padding-inline: 32px; } }
+
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
+
+  /* header */
+  .top { border-bottom: 1px solid var(--line); }
+  .top-in {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 16px; padding-block: 16px;
+  }
+  .brand { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .name { font-family: var(--serif); font-size: 17px; letter-spacing: -0.01em; }
+  .name-ar { font-size: 15px; color: var(--ink2); }
+  .lang { display: flex; align-items: center; gap: 2px; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: var(--card); }
+  .lang button {
+    appearance: none; border: 0; background: transparent; cursor: pointer;
+    font: inherit; font-size: 13px; line-height: 1; color: var(--ink2);
+    padding: 7px 11px; border-radius: 999px;
+  }
+  .lang button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+
+  /* hero */
+  .hero { padding-block: 44px 36px; }
+  @media (min-width: 720px) { .hero { padding-block: 64px 48px; } }
+  h1 {
+    margin: 0; font-family: var(--serif); font-weight: 400;
+    font-size: clamp(27px, 5.2vw, 42px); line-height: 1.15; letter-spacing: -0.022em;
+    max-width: 20ch; text-wrap: balance;
+  }
+  .nw { white-space: nowrap; }
+  body.lang-ar h1, body.lang-ar h2 {
+    font-family: "SF Arabic", "Geeza Pro", "Noto Naskh Arabic", "Segoe UI", Tahoma, Arial, sans-serif;
+    letter-spacing: 0; line-height: 1.4;
+  }
+  .lead { margin: 18px 0 0; color: var(--ink2); font-size: 17px; max-width: 52ch; }
+
+  /* sections */
+  .sec { border-top: 1px solid var(--line); padding-block: 40px; }
+  @media (min-width: 720px) { .sec { padding-block: 52px; } }
+  .kicker {
+    margin: 0 0 6px; color: var(--ink2); font-size: 11px;
+    letter-spacing: 0.14em; text-transform: uppercase;
+  }
+  h2 {
+    margin: 0 0 22px; font-family: var(--serif); font-weight: 400;
+    font-size: clamp(21px, 3vw, 27px); line-height: 1.25; letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+
+  /* services */
+  .services { display: grid; gap: 26px; }
+  @media (min-width: 820px) { .services { grid-template-columns: repeat(3, 1fr); gap: 32px; } }
+  .service h3 { margin: 0 0 6px; font-size: 16px; line-height: 1.4; font-weight: 650; letter-spacing: -0.005em; }
+  .service p { margin: 0; color: var(--ink2); font-size: 15px; }
+
+  /* work */
+  .grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+  @media (min-width: 560px) { .grid { grid-template-columns: 1fr 1fr; } }
+  @media (min-width: 1000px) {
+    .grid { grid-template-columns: repeat(3, 1fr); }
+    .grid img.feature { grid-column: span 2; grid-row: span 2; aspect-ratio: auto; height: 100%; }
+  }
+  .grid img {
+    display: block; width: 100%; height: auto; aspect-ratio: 4 / 3;
+    object-fit: cover; border-radius: 10px; background: var(--panel);
+  }
+  .caption { margin: 14px 0 0; color: var(--ink2); font-size: 13px; }
+
+  /* prices */
+  .prices { display: grid; gap: 12px; }
+  @media (min-width: 760px) { .prices { grid-template-columns: repeat(3, 1fr); gap: 16px; } }
+  .card {
+    display: flex; flex-direction: column;
+    background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+    padding: 20px 20px 24px;
+    box-shadow: 0 1px 2px rgba(29, 27, 28, 0.035);
+  }
+  .card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .card .qty { color: var(--ink2); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; }
+  .badge {
+    flex: none; background: #efe7e0; color: #7d5a41;
+    font-size: 11px; font-weight: 650; letter-spacing: 0.04em; line-height: 1.5;
+    padding: 3px 9px; border-radius: 999px; white-space: nowrap;
+  }
+  .card .price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 10px; margin-top: 16px; }
+  .card .amount {
+    display: block; font-family: var(--serif);
+    font-size: clamp(36px, 7.8vw, 48px); line-height: 1; letter-spacing: -0.028em;
+  }
+  .card .was {
+    color: var(--ink2); font-size: 16px; text-decoration: line-through;
+    text-decoration-thickness: 1px; text-decoration-color: currentColor;
+  }
+  .card .note { margin: 14px 0 0; color: var(--ink2); font-size: 14px; }
+  .prices-foot { margin: 18px 0 0; color: var(--ink2); font-size: 14px; }
+
+  /* steps */
+  .steps { margin: 0; padding: 0; list-style: none; counter-reset: step; display: grid; gap: 14px; }
+  @media (min-width: 760px) { .steps { grid-template-columns: repeat(3, 1fr); gap: 28px; } }
+  .steps li { position: relative; padding-inline-start: 34px; color: var(--ink); font-size: 15px; }
+  .steps li::before {
+    counter-increment: step; content: counter(step);
+    position: absolute; inset-inline-start: 0; top: 1px;
+    width: 22px; height: 22px; border-radius: 999px;
+    background: var(--ink); color: #fff;
+    font-family: var(--sans); font-size: 12px; line-height: 22px; text-align: center;
+  }
+
+  /* contact */
+  .cta {
+    background: var(--panel); border-radius: 18px; padding: 28px 22px 30px;
+  }
+  @media (min-width: 720px) { .cta { padding: 40px 40px 42px; } }
+  .cta h2 { margin-bottom: 10px; }
+  .cta p { margin: 0; color: var(--ink2); font-size: 15px; max-width: 46ch; }
+  .actions { display: grid; gap: 10px; margin-top: 22px; }
+  @media (min-width: 560px) { .actions { grid-auto-flow: column; justify-content: start; } }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 48px; padding: 12px 22px; border-radius: 999px;
+    background: var(--ink); color: #fff; text-decoration: none;
+    font-size: 15px; font-weight: 600; overflow-wrap: anywhere; text-align: center;
+  }
+  .btn.ghost { background: transparent; color: var(--ink); border: 1px solid var(--ink); }
+  .btn:hover { opacity: 0.88; }
+
+  footer { padding-block: 26px 40px; color: var(--ink2); font-size: 13px; }
+</style>
+</head>
+<body class="lang-en">
+<header class="top">
+  <div class="wrap top-in">
+    <div class="brand">
+      <span class="name">Mohamed Gamil</span>
+      <span class="name-ar" lang="ar" dir="rtl">محمد جميل</span>
+    </div>
+    <div class="lang" role="group" aria-label="Language / اللغة">
+      <button type="button" data-set="en" aria-pressed="true">EN</button>
+      <button type="button" data-set="ar" aria-pressed="false" lang="ar">ع</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <h1 data-en>Product photo retouching and product visuals for <span class="nw">e-commerce</span> brands.</h1>
+    <h1 data-ar lang="ar" dir="rtl">تصحيح صور المنتجات وتجهيز صور احترافية لبراندات التجارة الإلكترونية.</h1>
+    <p class="lead" data-en>Clean backgrounds, corrected colour and light, and sets that hold together across a whole collection.</p>
+    <p class="lead" data-ar lang="ar" dir="rtl">خلفيات نضيفة، تصحيح للألوان والإضاءة، وصور متناسقة على طول الكولكشن.</p>
+  </section>
+
+  <section class="sec wrap" aria-labelledby="services-title">
+    <p class="kicker" data-en>Services</p>
+    <p class="kicker" data-ar lang="ar" dir="rtl">الخدمات</p>
+    <h2 id="services-title" data-en>What the work covers</h2>
+    <h2 id="services-title-ar" data-ar lang="ar" dir="rtl">بنعمل إيه بالظبط</h2>
+
+    <div class="services">
+      <div class="service">
+        <h3 data-en>Retouching photos you already have</h3>
+        <h3 data-ar lang="ar" dir="rtl">تصحيح الصور اللي عندك</h3>
+        <p data-en>Background clean-up, colour and light correction, and detail work on your existing product shots.</p>
+        <p data-ar lang="ar" dir="rtl">تنضيف الخلفية، تصحيح الألوان والإضاءة، وتظبيط التفاصيل في صور المنتجات اللي عندك.</p>
+      </div>
+      <div class="service">
+        <h3 data-en>Product visuals for pages and ads</h3>
+        <h3 data-ar lang="ar" dir="rtl">صور منتجات لصفحات المنتج والإعلانات</h3>
+        <p data-en>Images prepared for product pages, catalogues and paid ads.</p>
+        <p data-ar lang="ar" dir="rtl">صور مجهزة لصفحة المنتج والكتالوج والإعلانات الممولة.</p>
+      </div>
+      <div class="service">
+        <h3 data-en>One consistent set per collection</h3>
+        <h3 data-ar lang="ar" dir="rtl">سِت متناسق لكل مجموعة</h3>
+        <p data-en>The same light, angle and background on every product, so a collection reads as one set.</p>
+        <p data-ar lang="ar" dir="rtl">نفس الإضاءة والزاوية والخلفية على كل منتج، علشان المجموعة تبان قطعة واحدة.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec wrap" aria-labelledby="work-title">
+    <p class="kicker" data-en>Work</p>
+    <p class="kicker" data-ar lang="ar" dir="rtl">الشغل</p>
+    <h2 id="work-title" data-en>Selected work</h2>
+    <h2 id="work-title-ar" data-ar lang="ar" dir="rtl">أعمال مختارة</h2>
+    <div class="grid">
+      <img class="feature" src="1-sample-01.jpg" alt="Deep blue sapphire resting on black silk" loading="lazy" width="1400" height="1050">
+      <img src="2-sample-02.jpg" alt="Green and amber glass fragrance bottle set among ferns" loading="lazy" width="1200" height="900">
+      <img src="work-1.jpg" alt="Cream leather three-seat sofa in a sunlit room with a herringbone wood floor" loading="lazy" width="1254" height="1254">
+      <img src="3-sample-03.jpg" alt="Roast chicken on spiced rice, served on a platter" loading="lazy" width="1200" height="900">
+      <img src="4-sample-04.jpg" alt="Diamond pendant necklace on a pale surface" loading="lazy" width="1200" height="900">
+      <img src="5-sample-05.jpg" alt="Detailer polishing the hood of a black car in a studio garage" loading="lazy" width="1200" height="900">
+      <img src="6-sample-06.jpg" alt="Set of miniature fragrance bottles in an open presentation case" loading="lazy" width="1200" height="900">
+      <img src="9-sample-09.jpg" alt="Crystal chandelier lit against a pale ceiling" loading="lazy" width="1200" height="900">
+      <img src="7-sample-07.jpg" alt="Two chicken wraps filled with slaw and garlic sauce" loading="lazy" width="1200" height="900">
+      <img src="8-sample-08.jpg" alt="Pair of gold hoop earrings with polished drops on stone" loading="lazy" width="1200" height="900">
+      <img src="work-6.jpg" alt="Green onyx side table beside a boucle sofa arm" loading="lazy" width="1254" height="1254">
+      <img src="10-sample-11.jpg" alt="Rose-gold necklace with small spike pendants on black stone" loading="lazy" width="1200" height="900">
+    </div>
+    <p class="caption" data-en>Recent product visuals: fragrance, jewellery, food, furniture and automotive.</p>
+    <p class="caption" data-ar lang="ar" dir="rtl">صور منتجات حديثة: عطور، مجوهرات، أطعمة، أثاث وسيارات.</p>
+  </section>
+
+  <section class="sec wrap" aria-labelledby="prices-title">
+    <p class="kicker" data-en>Prices</p>
+    <p class="kicker" data-ar lang="ar" dir="rtl">الأسعار</p>
+    <h2 id="prices-title" data-en>Three sets, in US dollars</h2>
+    <h2 id="prices-title-ar" data-ar lang="ar" dir="rtl">٣ باكدجات، بالدولار</h2>
+
+    <div class="prices">
+      <article class="card">
+        <div class="card-head">
+          <span class="qty" data-en>3 images</span>
+          <span class="qty" data-ar lang="ar" dir="rtl">3 صور</span>
+        </div>
+        <div class="price"><span class="amount" dir="ltr">$25</span><s class="was" dir="ltr">$75</s><span class="badge" data-en>67% off</span><span class="badge" data-ar lang="ar" dir="rtl">خصم 67%</span></div>
+        <p class="note" data-en>A few products, or one product from three angles.</p>
+        <p class="note" data-ar lang="ar" dir="rtl">عدد صغير من المنتجات، أو منتج واحد من ٣ زوايا.</p>
+      </article>
+      <article class="card">
+        <div class="card-head">
+          <span class="qty" data-en>6 images</span>
+          <span class="qty" data-ar lang="ar" dir="rtl">6 صور</span>
+        </div>
+        <div class="price"><span class="amount" dir="ltr">$99</span><s class="was" dir="ltr">$150</s><span class="badge" data-en>34% off</span><span class="badge" data-ar lang="ar" dir="rtl">خصم 34%</span></div>
+        <p class="note" data-en>A small collection.</p>
+        <p class="note" data-ar lang="ar" dir="rtl">لمجموعة صغيرة.</p>
+      </article>
+      <article class="card">
+        <div class="card-head">
+          <span class="qty" data-en>24 images</span>
+          <span class="qty" data-ar lang="ar" dir="rtl">24 صورة</span>
+        </div>
+        <div class="price"><span class="amount" dir="ltr">$249</span><s class="was" dir="ltr">$600</s><span class="badge" data-en>58% off</span><span class="badge" data-ar lang="ar" dir="rtl">خصم 58%</span></div>
+        <p class="note" data-en>A full collection or a catalogue.</p>
+        <p class="note" data-ar lang="ar" dir="rtl">لمجموعة كاملة أو كتالوج.</p>
+      </article>
+    </div>
+    <p class="prices-foot" data-en>Every pack is priced against the single-image rate of $25, so the crossed-out figure is simply $25 × the number of images. A bigger set or ongoing work: email me for a quote.</p>
+    <p class="prices-foot" data-ar lang="ar" dir="rtl">سعر الصورة الواحدة 25 دولار، والسعر المشطوب هو 25 × عدد الصور. محتاج عدد أكبر أو شغل مستمر؟ ابعت إيميل وأنا أبعتلك عرض سعر.</p>
+  </section>
+
+  <section class="sec wrap" aria-labelledby="how-title">
+    <p class="kicker" data-en>How it works</p>
+    <p class="kicker" data-ar lang="ar" dir="rtl">بيتم إزاي</p>
+    <h2 id="how-title" data-en>Three steps</h2>
+    <h2 id="how-title-ar" data-ar lang="ar" dir="rtl">٣ خطوات</h2>
+    <ol class="steps">
+      <li>
+        <span data-en>You send the photos.</span>
+        <span data-ar lang="ar" dir="rtl">تبعت الصور.</span>
+      </li>
+      <li>
+        <span data-en>They come back retouched and ready to publish.</span>
+        <span data-ar lang="ar" dir="rtl">ترجعلك متظبطة وجاهزة للنشر.</span>
+      </li>
+      <li>
+        <span data-en>You put them on the product page or the ad.</span>
+        <span data-ar lang="ar" dir="rtl">تنشرها على صفحة المنتج أو الإعلان.</span>
+      </li>
+    </ol>
+  </section>
+
+  <section class="sec wrap" aria-labelledby="contact-title">
+    <div class="cta">
+      <p class="kicker" data-en>Get in touch</p>
+      <p class="kicker" data-ar lang="ar" dir="rtl">تواصل</p>
+      <h2 id="contact-title" data-en>Start with your photos</h2>
+      <h2 id="contact-title-ar" data-ar lang="ar" dir="rtl">ابدأ بصورك</h2>
+      <p data-en>Tell me what you sell and how many images you need. I will confirm the set and how to send the files.</p>
+      <p data-ar lang="ar" dir="rtl">قولي بتشتغل في إيه ومحتاج كام صورة. وأنا أأكدلك الباكدج وإزاي تبعت الملفات.</p>
+      <div class="actions">
+        <a class="btn" href="mailto:mohammed.gamil104@gmail.com?subject=Product%20photo%20retouching" dir="ltr">mohammed.gamil104@gmail.com</a>
+        <a class="btn ghost" href="https://wa.me/201553815998" dir="ltr">WhatsApp +20 155 381 5998</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">© 2026 Mohamed Gamil</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var body = document.body;
+  var buttons = document.querySelectorAll('[data-set]');
+  function setLang(lang) {
+    body.className = 'lang-' + lang;
+    root.lang = lang;
+    root.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].setAttribute('aria-pressed', buttons[i].getAttribute('data-set') === lang ? 'true' : 'false');
+    }
+    try { localStorage.setItem('mg-lang', lang); } catch (e) {}
+  }
+  for (var i = 0; i < buttons.length; i++) {
+    buttons[i].addEventListener('click', function () { setLang(this.getAttribute('data-set')); });
+  }
+  try {
+    var saved = localStorage.getItem('mg-lang');
+    if (saved === 'ar' || saved === 'en') { setLang(saved); }
+  } catch (e) {}
+})();
+</script>
+</body>
+</html>
