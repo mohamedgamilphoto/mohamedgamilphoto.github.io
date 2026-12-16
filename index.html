@@ -109,7 +109,8 @@
 
   /* prices */
   .prices { display: grid; gap: 12px; }
-  @media (min-width: 760px) { .prices { grid-template-columns: repeat(3, 1fr); gap: 16px; } }
+  @media (min-width: 620px) { .prices { grid-template-columns: repeat(2, 1fr); gap: 14px; } }
+  @media (min-width: 1000px) { .prices { grid-template-columns: repeat(4, 1fr); gap: 16px; } }
   .card {
     display: flex; flex-direction: column;
     background: var(--card); border: 1px solid var(--line); border-radius: 16px;
@@ -126,7 +127,7 @@
   .card .price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 10px; margin-top: 16px; }
   .card .amount {
     display: block; font-family: var(--serif);
-    font-size: clamp(36px, 7.8vw, 48px); line-height: 1; letter-spacing: -0.028em;
+    font-size: clamp(36px, 7.8vw, 44px); line-height: 1; letter-spacing: -0.028em;
   }
   .card .was {
     color: var(--ink2); font-size: 16px; text-decoration: line-through;
@@ -244,18 +245,27 @@
   <section class="sec wrap" aria-labelledby="prices-title">
     <p class="kicker" data-en>Prices</p>
     <p class="kicker" data-ar lang="ar" dir="rtl">الأسعار</p>
-    <h2 id="prices-title" data-en>Three sets, in US dollars</h2>
-    <h2 id="prices-title-ar" data-ar lang="ar" dir="rtl">٣ باكدجات، بالدولار</h2>
+    <h2 id="prices-title" data-en>Four options, in US dollars</h2>
+    <h2 id="prices-title-ar" data-ar lang="ar" dir="rtl">٤ اختيارات، بالدولار</h2>
 
     <div class="prices">
+      <article class="card">
+        <div class="card-head">
+          <span class="qty" data-en>1 image</span>
+          <span class="qty" data-ar lang="ar" dir="rtl">صورة واحدة</span>
+        </div>
+        <div class="price"><span class="amount" dir="ltr">$25</span></div>
+        <p class="note" data-en>One product, one shot. Every bigger set is built from this.</p>
+        <p class="note" data-ar lang="ar" dir="rtl">منتج واحد وصورة واحدة. أي باقة أكبر بتتبني من هنا.</p>
+      </article>
       <article class="card">
         <div class="card-head">
           <span class="qty" data-en>3 images</span>
           <span class="qty" data-ar lang="ar" dir="rtl">3 صور</span>
         </div>
-        <div class="price"><span class="amount" dir="ltr">$25</span><s class="was" dir="ltr">$75</s><span class="badge" data-en>67% off</span><span class="badge" data-ar lang="ar" dir="rtl">خصم 67%</span></div>
-        <p class="note" data-en>A few products, or one product from three angles.</p>
-        <p class="note" data-ar lang="ar" dir="rtl">عدد صغير من المنتجات، أو منتج واحد من ٣ زوايا.</p>
+        <div class="price"><span class="amount" dir="ltr">$25</span><span class="badge" data-en>Launch offer</span><span class="badge" data-ar lang="ar" dir="rtl">عرض إطلاق</span></div>
+        <p class="note" data-en>Three images for the price of one.</p>
+        <p class="note" data-ar lang="ar" dir="rtl">تلات صور بسعر صورة واحدة.</p>
       </article>
       <article class="card">
         <div class="card-head">
@@ -276,8 +286,8 @@
         <p class="note" data-ar lang="ar" dir="rtl">لمجموعة كاملة أو كتالوج.</p>
       </article>
     </div>
-    <p class="prices-foot" data-en>Every pack is priced against the single-image rate of $25, so the crossed-out figure is simply $25 × the number of images. A bigger set or ongoing work: email me for a quote.</p>
-    <p class="prices-foot" data-ar lang="ar" dir="rtl">سعر الصورة الواحدة 25 دولار، والسعر المشطوب هو 25 × عدد الصور. محتاج عدد أكبر أو شغل مستمر؟ ابعت إيميل وأنا أبعتلك عرض سعر.</p>
+    <p class="prices-foot" data-en>A single image is $25. The 3-image set at $25 is a launch offer, not a discount on a former price. On the 6- and 24-image sets, the crossed-out figure is what those images cost bought one at a time at $25. A bigger set or ongoing work: email me for a quote.</p>
+    <p class="prices-foot" data-ar lang="ar" dir="rtl">سعر الصورة الواحدة 25 دولار. باقة الـ3 صور بـ25 دولار عرض إطلاق، مش خصم على سعر قديم. في باقتي الـ6 والـ24، السعر المشطوب هو تكلفة نفس الصور لو اتشريت صورة صورة بـ25 دولار. محتاج عدد أكبر أو شغل مستمر؟ ابعت إيميل وأبعتلك عرض سعر.</p>
   </section>
 
   <section class="sec wrap" aria-labelledby="how-title">
